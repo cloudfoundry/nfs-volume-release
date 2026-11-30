@@ -1,14 +1,14 @@
 module code.cloudfoundry.org/nfsv3driver
 
 require (
-	code.cloudfoundry.org/cf-networking-helpers v0.104.0
-	code.cloudfoundry.org/debugserver v0.124.0
-	code.cloudfoundry.org/dockerdriver v0.116.0
-	code.cloudfoundry.org/goshims v0.122.0
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/cf-networking-helpers v0.105.0
+	code.cloudfoundry.org/debugserver v0.125.0
+	code.cloudfoundry.org/dockerdriver v0.117.0
+	code.cloudfoundry.org/goshims v0.123.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	code.cloudfoundry.org/volume-mount-options v0.176.0
-	code.cloudfoundry.org/volumedriver v0.201.0
+	code.cloudfoundry.org/volumedriver v0.202.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.9.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
@@ -18,8 +18,8 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/cfhttp/v2 v2.104.0 // indirect
-	code.cloudfoundry.org/clock v1.97.0 // indirect
+	code.cloudfoundry.org/cfhttp/v2 v2.105.0 // indirect
+	code.cloudfoundry.org/clock v1.98.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
