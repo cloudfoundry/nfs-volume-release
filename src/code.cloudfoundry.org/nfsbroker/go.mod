@@ -4,12 +4,12 @@ go 1.26.11
 
 require (
 	code.cloudfoundry.org/brokerapi/v13 v13.0.25
-	code.cloudfoundry.org/clock v1.97.0
-	code.cloudfoundry.org/debugserver v0.124.0
-	code.cloudfoundry.org/existingvolumebroker v0.244.0
-	code.cloudfoundry.org/goshims v0.122.0
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/service-broker-store v0.183.0
+	code.cloudfoundry.org/clock v1.98.0
+	code.cloudfoundry.org/debugserver v0.125.0
+	code.cloudfoundry.org/existingvolumebroker v0.245.0
+	code.cloudfoundry.org/goshims v0.123.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/service-broker-store v0.184.0
 	code.cloudfoundry.org/volume-mount-options v0.176.0
 	github.com/google/gofuzz v1.2.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.12.2
@@ -19,7 +19,7 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/credhub-cli v0.0.0-20261120165619-4af7cfa7be21 // indirect
+	code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 // indirect
 	github.com/cloudfoundry/socks5-proxy v0.2.198 // indirect
